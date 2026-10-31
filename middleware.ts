@@ -4,7 +4,7 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { canAccessRoute, type AppRole, type DoctorStatus } from "@/lib/auth/roles";
 
-const PUBLIC_ROUTES = ["/login", "/signup"];
+const PUBLIC_ROUTES = ["/login", "/signup", "/apply", "/unauthorized"];
 const AUTH_ROUTES = ["/login", "/signup"];
 // Routes a pending/rejected doctor is still allowed to reach.
 const DOCTOR_GATE_EXEMPT_ROUTES = ["/clinician/pending"];
